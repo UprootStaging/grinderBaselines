@@ -10398,7 +10398,7 @@
         "id": "fonts-010.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "font-weight-rule-008.xht"
       },
       {
@@ -10410,11 +10410,11 @@
         "id": "font-weight-rule-006.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "font-weight-rule-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "font-weight-rule-004.xht"
       },
       {
