@@ -1278,7 +1278,7 @@
         "id": "uri-006.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "uri-005.xht"
       },
       {
@@ -1322,7 +1322,7 @@
         "id": "universal-selector-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "units-009.xht"
       },
       {
@@ -3466,7 +3466,7 @@
         "id": "position-fixed-007.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "position-fixed-001.xht"
       },
       {
@@ -3954,11 +3954,11 @@
         "id": "padding-right-100.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "padding-right-095.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "padding-right-094.xht"
       },
       {
@@ -3970,7 +3970,7 @@
         "id": "padding-right-092.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "padding-right-091.xht"
       },
       {
@@ -4278,11 +4278,11 @@
         "id": "padding-left-100.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "padding-left-095.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "padding-left-094.xht"
       },
       {
@@ -4294,7 +4294,7 @@
         "id": "padding-left-092.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "padding-left-091.xht"
       },
       {
@@ -7154,11 +7154,11 @@
         "id": "margin-right-109.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-right-104.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-right-103.xht"
       },
       {
@@ -7406,11 +7406,11 @@
         "id": "margin-left-109.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-left-104.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-left-103.xht"
       },
       {
@@ -16698,7 +16698,7 @@
         "id": "c63-color-000.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "c62-percent-000.xht"
       },
       {
@@ -16726,7 +16726,7 @@
         "id": "c5526-fltclr-000.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "c5525-fltwidth-003.xht"
       },
       {
@@ -21010,7 +21010,7 @@
         "id": "border-color-006.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-color-005.xht"
       },
       {
@@ -24998,7 +24998,7 @@
         "id": "at-charset-072.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "at-charset-071.xht"
       },
       {
@@ -25442,7 +25442,7 @@
         "id": "abspos-containing-block-initial-009a.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "abspos-containing-block-initial-007.xht"
       },
       {
