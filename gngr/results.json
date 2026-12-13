@@ -4966,7 +4966,7 @@
         "id": "overflow-applies-to-008.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "overflow-applies-to-007.xht"
       },
       {
@@ -16546,7 +16546,7 @@
         "id": "child-selector-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "charset-attr-001.xht"
       },
       {
@@ -18582,7 +18582,7 @@
         "id": "border-top-color-031.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-top-color-030.xht"
       },
       {
@@ -19650,7 +19650,7 @@
         "id": "border-right-color-031.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-right-color-030.xht"
       },
       {
@@ -20654,7 +20654,7 @@
         "id": "border-left-color-031.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-left-color-030.xht"
       },
       {
@@ -21842,7 +21842,7 @@
         "id": "border-bottom-color-031.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-bottom-color-030.xht"
       },
       {
@@ -24938,11 +24938,11 @@
         "id": "at-import-009.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "at-charset-utf16-le-003.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "at-charset-utf16-le-002.xht"
       },
       {
@@ -24950,11 +24950,11 @@
         "id": "at-charset-utf16-le-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "at-charset-utf16-be-003.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "at-charset-utf16-be-002.xht"
       },
       {
@@ -24974,27 +24974,27 @@
         "id": "at-charset-quotes-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "at-charset-077.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "at-charset-076.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "at-charset-075.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "at-charset-074.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "at-charset-073.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "at-charset-072.xht"
       },
       {
@@ -25174,11 +25174,11 @@
         "id": "at-charset-012.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "at-charset-011.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "at-charset-010.xht"
       },
       {
@@ -25190,7 +25190,7 @@
         "id": "at-charset-008.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "at-charset-007.xht"
       },
       {
