@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Data URL Render Harness Test</title>
+  <!--
+    Demonstrates data: URL support in Render_Harness (and DataURLConnection fixes):
+    Before the fix in gngr commit 2feee3bf9054f16a8c60556fd6289029b6a6a8cf:
+      - All data: subresources failed in Render_Harness with MalformedURLException: unknown protocol: data,
+        leaving every box solid red (#c62828).
+      - Even with the handler registered, unfixed DataURLConnection stripped spaces from non-base64
+        data:text/css payloads (breaking ".ws-parent .ws-child"), converted '+' to space (breaking
+        ".plus-first+.plus-second"), and mangled '+' in percent-encoded Base64 fallbacks.
+    After the fix:
+      - All 5 test boxes render solid green (#2e7d32) with zero #c62828 failure pixels.
+  -->
+  <style>
+    body {
+      background-color: #f0f0f0;
+      font-family: sans-serif;
+      margin: 20px;
+      color: #111111;
+    }
+    h1 {
+      color: #003366;
+      font-size: 20px;
+      margin: 0 0 12px 0;
+    }
+    .row {
+      margin-bottom: 10px;
+    }
+    .label {
+      font-size: 13px;
+      margin-bottom: 4px;
+    }
+    .box {
+      width: 200px;
+      height: 40px;
+      line-height: 40px;
+      text-align: center;
+      background-color: #c62828;
+      color: #ffffff;
+      font-size: 13px;
+    }
+    .img-box {
+      width: 200px;
+      height: 40px;
+      background-color: #c62828;
+    }
+    .img-box img {
+      display: block;
+    }
+    .bg-data {
+      background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAAAoCAIAAAA0fiJLAAAAZElEQVR42u3SMQ0AAAgEsVfEgD+8Y4KJNKmCy6Wm4VwkwFgYC2OBsTAWxgJjYSyMBcbCWBgLjIWxMBYYC2NhLDAWxsJYYCyMhbHAWBgLY4GxMBbGAmNhLIwFxsJYGAuMhbH4awEicPvHEdaTmwAAAABJRU5ErkJggg==");
+      background-repeat: no-repeat;
+    }
+  </style>
+  <!-- Test 1: data:text/css stylesheet with descendant selector (tests data: protocol + whitespace preservation) -->
+  <link rel="stylesheet" href="data:text/css;charset=utf-8,.ws-parent .ws-child { background-color: #2e7d32; color: white; }">
+  <!-- Test 2: data:text/css stylesheet with adjacent-sibling '+' selector (tests literal '+' preservation) -->
+  <link rel="stylesheet" href="data:text/css;charset=utf-8,.plus-first+.plus-second{background-color:#2e7d32;color:white;}">
+</head>
+<body>
+  <h1>Data URL Render Harness Test</h1>
+
+  <div class="row">
+    <div class="label">1. data:text/css stylesheet (whitespace preserved)</div>
+    <div class="ws-parent">
+      <div class="box ws-child">PASS (green)</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="label">2. data:text/css adjacent-sibling '+' selector</div>
+    <div class="plus-first"></div>
+    <div class="box plus-second">PASS (green)</div>
+  </div>
+
+  <div class="row">
+    <div class="label">3. &lt;img src="data:image/png;base64,..."&gt; with whitespace</div>
+    <div class="img-box">
+      <img width="200" height="40" alt="FAIL" src="data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAAMgAAAAoCAIAAAA0fiJLAAAAZElEQVR42u3SMQ0AAAgEsVfEgD+8Y4KJNKmCy6Wm4VwkwFgYC2OBsTAWxgJjYSyMBcbCWBgLjIWxMBYYC2NhLDAWxsJYYCyMhbHAWBgLY4GxMBbGAmNhLIwFxsJYGAuMhbH4awEicPvHEdaTmwAAAABJRU5ErkJggg== ">
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="label">4. &lt;img src="data:image/png;base64,...+...%3D%3D"&gt; (GH #15 fallback)</div>
+    <div class="img-box">
+      <img width="200" height="40" alt="FAIL" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAAAoCAIAAAA0fiJLAAAAD3RFWHRDb21tZW50AHRlc3QtMTDFpnxgAAAAZElEQVR42u3SMQ0AAAgEsVfEgD+8Y4KJNKmCy6Wm4VwkwFgYC2OBsTAWxgJjYSyMBcbCWBgLjIWxMBYYC2NhLDAWxsJYYCyMhbHAWBgLY4GxMBbGAmNhLIwFxsJYGAuMhbH4awEicPvHEdaTmwAAAABJRU5ErkJggg%3D%3D">
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="label">5. CSS background-image: url("data:image/png;base64,...")</div>
+    <div class="img-box bg-data"></div>
+  </div>
+</body>
+</html>

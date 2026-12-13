@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>CSS background-size Visual Test</title>
+  <style>
+    body {
+      background-color: #f4f4f4;
+      color: #222222;
+      font-family: sans-serif;
+      margin: 16px;
+    }
+    h1 {
+      font-size: 18px;
+      margin: 0 0 6px 0;
+    }
+    p {
+      font-size: 13px;
+      margin: 0 0 12px 0;
+    }
+    table.grid {
+      border-collapse: separate;
+      border-spacing: 12px;
+    }
+    td.card {
+      background-color: #ffffff;
+      border: 1px solid #cccccc;
+      padding: 10px;
+      vertical-align: top;
+      width: 210px;
+    }
+    .label {
+      font-size: 12px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+    .box {
+      width: 100px;
+      height: 100px;
+      background-color: #cc0000;
+    }
+    .t1 {
+      background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR42mNgWMUAAAFYAKtgSKW/AAAAAElFTkSuQmCC);
+      background-size: cover;
+      background-repeat: no-repeat;
+    }
+    .t2 {
+      background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR42mNgWMUAAAFYAKtgSKW/AAAAAElFTkSuQmCC);
+      background-size: 100% 100%;
+      background-repeat: no-repeat;
+    }
+    .t3 {
+      background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR42mNgWMUAAAFYAKtgSKW/AAAAAElFTkSuQmCC);
+      background-size: 100px 100px;
+      background-repeat: no-repeat;
+    }
+    .t4 {
+      background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR42mNgWMUAAAFYAKtgSKW/AAAAAElFTkSuQmCC);
+      background-size: 100px;
+      background-repeat: no-repeat;
+    }
+    .t5 {
+      background: #cc0000 url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR42mNgWMUAAAFYAKtgSKW/AAAAAElFTkSuQmCC) center / cover no-repeat;
+    }
+    .t6 {
+      width: 100px;
+      height: 50px;
+      background-color: #cc0000;
+      background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAABCAIAAAB7QOjdAAAADUlEQVR42mNgWMUARAAErQFVP4fnzgAAAABJRU5ErkJggg==);
+      background-size: contain;
+      background-repeat: no-repeat;
+    }
+    .t7 {
+      background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAKCAIAAABJ+IsHAAAAIElEQVR42mM4w8BAEDGsIg0RZeaoxaMWj1o8ajG5FgMAALopkNuoZ5oAAAAASUVORK5CYII=);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .t8 {
+      background-color: #00aa00;
+      background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAIAAAAC64paAAAAGklEQVR42mM4w8BANmIY1TyqeVTzqOaB1QwA9Yw+0GhudDYAAAAASUVORK5CYII=);
+      background-size: 0px 0px;
+      background-repeat: repeat;
+    }
+    .t9 {
+      width: 80px;
+      height: 80px;
+      border: 10px solid #333333;
+      background-color: #cc0000;
+      background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR42mNgWMUAAAFYAKtgSKW/AAAAAElFTkSuQmCC);
+      background-size: 100% 100%;
+      background-repeat: no-repeat;
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS background-size Visual Test</h1>
+  <p>Pass = all 9 indicator boxes below are solid green (no red visible).</p>
+  <table class="grid">
+    <tr>
+      <td class="card">
+        <div class="label">1. cover (1x1)</div>
+        <div class="box t1"></div>
+      </td>
+      <td class="card">
+        <div class="label">2. 100% 100% (1x1)</div>
+        <div class="box t2"></div>
+      </td>
+      <td class="card">
+        <div class="label">3. 100px 100px (1x1)</div>
+        <div class="box t3"></div>
+      </td>
+    </tr>
+    <tr>
+      <td class="card">
+        <div class="label">4. 100px auto (1x1)</div>
+        <div class="box t4"></div>
+      </td>
+      <td class="card">
+        <div class="label">5. shorthand / cover</div>
+        <div class="box t5"></div>
+      </td>
+      <td class="card">
+        <div class="label">6. contain (2x1 in 100x50)</div>
+        <div class="t6"></div>
+      </td>
+    </tr>
+    <tr>
+      <td class="card">
+        <div class="label">7. cover + center crop</div>
+        <div class="box t7"></div>
+      </td>
+      <td class="card">
+        <div class="label">8. 0px 0px hides image</div>
+        <div class="box t8"></div>
+      </td>
+      <td class="card">
+        <div class="label">9. 100% 100% padding-box</div>
+        <div class="t9"></div>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

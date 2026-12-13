@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Test 294 Follow-up - Remaining HtmlParser.parseForEndTag issues</title>
+  <style>
+    body {
+      margin: 0;
+    }
+    .box {
+      width: 200px;
+      height: 100px;
+      background-color: green;
+      overflow: hidden;
+    }
+    .fail {
+      width: 200px;
+      height: 100px;
+      background-color: red;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <div id="fail1" class="fail"></div>
+    <div id="fail2a" class="fail" data-v="&lt;/div&gt;"></div>
+    <div id="fail2b" class="fail"></div>
+    <div id="fail3a" class="fail"></div>
+    <div id="fail3b" class="fail"></div>
+    <div id="fail4" class="fail" data-v="&lt;![CDATA[x]]&gt;"></div>
+  </div>
+
+  <!-- 1. Task 1: '<<' must not swallow </style> -->
+  <style>/*<</style>
+  <style>#fail1 { display: none; }</style>
+
+  <!-- 2a. Task 2: non-matching </...> must not drop '>' -->
+  <style>#fail2a[data-v="</div>"] { display: none; }</style>
+
+  <!-- 2b. Task 2: unclosed '</' must not swallow </style> -->
+  <style>/*</x</style>
+  <style>#fail2b { display: none; }</style>
+
+  <!-- 3a. Task 3: readCData must recognize ']]]>' -->
+  <style><![CDATA[/*]]]></style>
+  <style>#fail3a { display: none; }</style>
+  <style>/* ]]> */</style>
+
+  <!-- 3b. Task 3: readCData must recognize ']x]]>' -->
+  <style><![CDATA[/*]x]]></style>
+  <style>#fail3b { display: none; }</style>
+  <style>/* ]]> */</style>
+
+  <!-- 4. Task 4: HTML5 raw-text rule - '<![CDATA[' must not be stripped in text/html -->
+  <style>#fail4[data-v="<![CDATA[x]]>"] { display: none; }</style>
+</body>
+</html>

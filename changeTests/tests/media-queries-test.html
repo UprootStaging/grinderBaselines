@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>CSS Media Queries Visual Test Page</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+      font-size: 14px;
+      line-height: 1.4;
+      color: #1e293b;
+      background-color: #f8fafc;
+    }
+
+    /* Pixel ruler anchored at x = 0 */
+    .ruler-wrap {
+      margin: 0;
+      padding: 0;
+      background-color: #e2e8f0;
+      border-bottom: 1px solid #94a3b8;
+      overflow: hidden;
+    }
+    .ruler-table {
+      border-collapse: collapse;
+      table-layout: fixed;
+      width: 1200px;
+      margin: 0;
+      padding: 0;
+    }
+    .ruler-cell {
+      width: 100px;
+      padding: 0;
+      border-right: 2px solid #334155;
+      text-align: right;
+      font-size: 11px;
+      font-weight: bold;
+      color: #334155;
+      background-color: #e2e8f0;
+    }
+    .ruler-label {
+      padding: 2px 4px;
+    }
+
+    /* Live width banner */
+    .width-banner {
+      padding: 10px 14px;
+      background-color: #475569;
+      color: #ffffff;
+      font-weight: bold;
+      border-bottom: 2px solid #1e293b;
+    }
+    .wb-title {
+      display: inline-block;
+      margin-right: 12px;
+    }
+    .wb-slot {
+      display: inline-block;
+      padding: 2px 8px;
+      margin-right: 6px;
+      border: 1px solid #ffffff;
+      background-color: #0f172a;
+      color: #ffffff;
+      visibility: hidden;
+    }
+
+    .container {
+      padding: 12px;
+    }
+
+    h1 {
+      margin: 4px 0 6px 0;
+      font-size: 20px;
+      color: #0f172a;
+    }
+    h2 {
+      margin: 14px 0 6px 0;
+      padding-bottom: 3px;
+      font-size: 15px;
+      color: #0f172a;
+      border-bottom: 2px solid #cbd5e1;
+    }
+    h3 {
+      margin: 10px 0 4px 0;
+      font-size: 13px;
+      color: #334155;
+    }
+    p {
+      margin: 4px 0 8px 0;
+    }
+    code {
+      font-family: monospace;
+      font-size: 12px;
+      background-color: #e2e8f0;
+      padding: 1px 4px;
+    }
+
+    .legend {
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      padding: 8px 12px;
+      margin-bottom: 10px;
+    }
+    .section {
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      padding: 10px 12px;
+      margin-bottom: 10px;
+    }
+
+    /* Visibility hidden -> visible slots */
+    .grid-table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-bottom: 8px;
+    }
+    .grid-table th,
+    .grid-table td {
+      border: 1px solid #cbd5e1;
+      padding: 5px 8px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    .grid-table th {
+      background-color: #f1f5f9;
+      font-size: 12px;
+      color: #334155;
+    }
+
+    .ladder-row {
+      margin: 4px 0 8px 0;
+    }
+    .ladder-cell {
+      display: inline-block;
+      border: 1px solid #94a3b8;
+      background-color: #f8fafc;
+      padding: 4px 7px;
+      margin: 0 4px 4px 0;
+      font-size: 12px;
+    }
+    .ladder-label {
+      display: block;
+      font-family: monospace;
+      font-weight: bold;
+      color: #334155;
+      margin-bottom: 3px;
+    }
+    .vis-slot {
+      display: inline-block;
+      padding: 2px 6px;
+      font-size: 11px;
+      font-weight: bold;
+      border: 1px solid #15803d;
+      background-color: #16a34a;
+      color: #ffffff;
+      visibility: hidden;
+    }
+
+    /* Deterministic PASS / FAIL badges (two slots, no layout shift) */
+    .st-pass,
+    .st-fail {
+      display: inline-block;
+      padding: 2px 7px;
+      font-size: 11px;
+      font-weight: bold;
+      margin-right: 4px;
+    }
+    .st-pass {
+      background-color: #16a34a;
+      color: #ffffff;
+      border: 1px solid #15803d;
+    }
+    .st-fail {
+      background-color: #dc2626;
+      color: #ffffff;
+      border: 1px solid #b91c1c;
+    }
+
+    /* Initial state for tests expected to MATCH: FAIL visible, PASS hidden */
+    .expect-match .st-pass { visibility: hidden; }
+    .expect-match .st-fail { visibility: visible; }
+
+    /* Initial state for tests expected NOT to match: PASS visible, FAIL hidden */
+    .expect-nomatch .st-pass { visibility: visible; }
+    .expect-nomatch .st-fail { visibility: hidden; }
+
+    /* Responsive layout demo */
+    .resp-wrap {
+      margin-top: 6px;
+      margin-bottom: 8px;
+    }
+    .resp-col {
+      display: block;
+      width: auto;
+      background-color: #dbeafe;
+      border: 2px solid #2563eb;
+      padding: 8px 10px;
+      margin-bottom: 6px;
+      vertical-align: top;
+    }
+
+    /* Cascade order tests */
+    #cas-override .st-pass { visibility: hidden; }
+    #cas-override .st-fail { visibility: visible; }
+
+    #cas-no-spec .st-pass { visibility: hidden; }
+    #cas-no-spec .st-fail { visibility: visible; }
+
+    /* ============================================================
+       Media Queries under test (CSS3 Media Queries Level 3)
+       ============================================================ */
+
+    /* Live Width Banner */
+    @media (max-width: 499px) {
+      .width-banner { background-color: #7c3aed; }
+      .wb-lt500 { visibility: visible; }
+    }
+    @media (min-width: 500px) and (max-width: 799px) {
+      .width-banner { background-color: #2563eb; }
+      .wb-500-799 { visibility: visible; }
+    }
+    @media (min-width: 800px) and (max-width: 1099px) {
+      .width-banner { background-color: #0d9488; }
+      .wb-800-1099 { visibility: visible; }
+    }
+    @media (min-width: 1100px) {
+      .width-banner { background-color: #16a34a; }
+      .wb-ge1100 { visibility: visible; }
+    }
+
+    /* Section 1: Mutually exclusive width ranges */
+    @media (max-width: 499px) { #w-range-1 { visibility: visible; } }
+    @media (min-width: 500px) and (max-width: 799px) { #w-range-2 { visibility: visible; } }
+    @media (min-width: 800px) and (max-width: 1099px) { #w-range-3 { visibility: visible; } }
+    @media (min-width: 1100px) { #w-range-4 { visibility: visible; } }
+
+    /* Section 1: Cumulative min-width ladder */
+    @media (min-width: 300px) { #w-min-300 { visibility: visible; } }
+    @media (min-width: 500px) { #w-min-500 { visibility: visible; } }
+    @media (min-width: 700px) { #w-min-700 { visibility: visible; } }
+    @media (min-width: 900px) { #w-min-900 { visibility: visible; } }
+    @media (min-width: 1100px) { #w-min-1100 { visibility: visible; } }
+    @media (min-width: 1300px) { #w-min-1300 { visibility: visible; } }
+
+    /* Section 1: Cumulative max-width ladder */
+    @media (max-width: 1200px) { #w-max-1200 { visibility: visible; } }
+    @media (max-width: 900px) { #w-max-900 { visibility: visible; } }
+    @media (max-width: 600px) { #w-max-600 { visibility: visible; } }
+    @media (max-width: 400px) { #w-max-400 { visibility: visible; } }
+
+    /* Section 1: Width em units */
+    @media (min-width: 40em) { #w-min-40em { visibility: visible; } }
+    @media (max-width: 39.99em) { #w-max-39em { visibility: visible; } }
+
+    /* Section 2: Mutually exclusive height ranges */
+    @media (max-height: 399px) { #h-range-1 { visibility: visible; } }
+    @media (min-height: 400px) and (max-height: 699px) { #h-range-2 { visibility: visible; } }
+    @media (min-height: 700px) and (max-height: 999px) { #h-range-3 { visibility: visible; } }
+    @media (min-height: 1000px) { #h-range-4 { visibility: visible; } }
+
+    /* Section 2: Cumulative min-height ladder */
+    @media (min-height: 300px) { #h-min-300 { visibility: visible; } }
+    @media (min-height: 500px) { #h-min-500 { visibility: visible; } }
+    @media (min-height: 700px) { #h-min-700 { visibility: visible; } }
+    @media (min-height: 900px) { #h-min-900 { visibility: visible; } }
+
+    /* Section 2: Height em units */
+    @media (min-height: 30em) { #h-min-30em { visibility: visible; } }
+    @media (max-height: 29.99em) { #h-max-29em { visibility: visible; } }
+
+    /* Section 3: Media types */
+    @media all {
+      #mt-all .st-pass { visibility: visible; }
+      #mt-all .st-fail { visibility: hidden; }
+    }
+    @media screen {
+      #mt-screen .st-pass { visibility: visible; }
+      #mt-screen .st-fail { visibility: hidden; }
+    }
+    @media only screen {
+      #mt-only-screen .st-pass { visibility: visible; }
+      #mt-only-screen .st-fail { visibility: hidden; }
+    }
+    @media print {
+      #mt-print .st-pass { visibility: hidden; }
+      #mt-print .st-fail { visibility: visible; }
+    }
+    @media speech {
+      #mt-speech .st-pass { visibility: hidden; }
+      #mt-speech .st-fail { visibility: visible; }
+    }
+
+    /* Section 4: Logical operators */
+    @media screen and (min-width: 1px) {
+      #op-and-true .st-pass { visibility: visible; }
+      #op-and-true .st-fail { visibility: hidden; }
+    }
+    @media screen and (max-width: 1px) {
+      #op-and-false .st-pass { visibility: hidden; }
+      #op-and-false .st-fail { visibility: visible; }
+    }
+    @media print, screen {
+      #op-or-types .st-pass { visibility: visible; }
+      #op-or-types .st-fail { visibility: hidden; }
+    }
+    @media (max-width: 1px), (min-width: 1px) {
+      #op-or-features .st-pass { visibility: visible; }
+      #op-or-features .st-fail { visibility: hidden; }
+    }
+    @media not print {
+      #op-not-print .st-pass { visibility: visible; }
+      #op-not-print .st-fail { visibility: hidden; }
+    }
+    @media not screen {
+      #op-not-screen .st-pass { visibility: hidden; }
+      #op-not-screen .st-fail { visibility: visible; }
+    }
+    @media not all and (max-width: 1px) {
+      #op-not-all-false .st-pass { visibility: visible; }
+      #op-not-all-false .st-fail { visibility: hidden; }
+    }
+    @media (min-width: 600px) and (min-height: 400px) {
+      #op-2d-check { visibility: visible; }
+    }
+
+    /* Section 5: Orientation & Aspect Ratio */
+    @media (orientation: landscape) { #orient-landscape { visibility: visible; } }
+    @media (orientation: portrait) { #orient-portrait { visibility: visible; } }
+
+    @media (max-aspect-ratio: 1/1) { #ar-max-1-1 { visibility: visible; } }
+    @media (min-aspect-ratio: 1/1) { #ar-min-1-1 { visibility: visible; } }
+    @media (min-aspect-ratio: 4/3) { #ar-min-4-3 { visibility: visible; } }
+    @media (min-aspect-ratio: 16/9) { #ar-min-16-9 { visibility: visible; } }
+
+    /* Section 6: Display & Device features */
+    @media (color) {
+      #df-color .st-pass { visibility: visible; }
+      #df-color .st-fail { visibility: hidden; }
+    }
+    @media (monochrome) {
+      #df-mono .st-pass { visibility: hidden; }
+      #df-mono .st-fail { visibility: visible; }
+    }
+    @media (min-color: 4) { #df-min-color-4 { visibility: visible; } }
+    @media (min-color: 8) { #df-min-color-8 { visibility: visible; } }
+    @media (min-resolution: 72dpi) { #df-res-72dpi { visibility: visible; } }
+    @media (min-resolution: 96dpi) { #df-res-96dpi { visibility: visible; } }
+    @media (min-resolution: 1dppx) { #df-res-1dppx { visibility: visible; } }
+    @media (min-resolution: 192dpi) { #df-res-192dpi { visibility: visible; } }
+    @media (min-device-width: 100px) { #df-dev-w-100 { visibility: visible; } }
+    @media (min-device-height: 100px) { #df-dev-h-100 { visibility: visible; } }
+
+    /* Section 7: Responsive layout & Cascade */
+    @media (min-width: 700px) {
+      .resp-col {
+        display: inline-block;
+        width: 45%;
+        margin-right: 1%;
+        background-color: #dcfce7;
+        border-color: #16a34a;
+      }
+      #resp-wide { visibility: visible; }
+    }
+    @media (max-width: 699px) {
+      .resp-col {
+        display: block;
+        width: auto;
+        background-color: #fef3c7;
+        border-color: #d97706;
+      }
+      #resp-narrow { visibility: visible; }
+    }
+
+    /* Cascade test 1: normal rule overridden by @media later in source */
+    @media screen and (min-width: 1px) {
+      #cas-override .st-pass { visibility: visible; }
+      #cas-override .st-fail { visibility: hidden; }
+    }
+
+    /* Cascade test 2: @media rule must NOT have higher specificity than later normal rule */
+    @media screen and (min-width: 1px) {
+      #cas-no-spec .st-pass { visibility: hidden; }
+      #cas-no-spec .st-fail { visibility: visible; }
+    }
+    #cas-no-spec .st-pass { visibility: visible; }
+    #cas-no-spec .st-fail { visibility: hidden; }
+  </style>
+
+  <!-- Section 7: <style media="..."> attribute tests -->
+  <style media="screen">
+    #attr-screen .st-pass { visibility: visible; }
+    #attr-screen .st-fail { visibility: hidden; }
+  </style>
+  <style media="print">
+    #attr-print .st-pass { visibility: hidden; }
+    #attr-print .st-fail { visibility: visible; }
+  </style>
+  <style media="screen and (min-width: 600px)">
+    #attr-screen-600 { visibility: visible; }
+  </style>
+
+  <!-- Section 8a: Isolated <style> for unknown media feature error recovery -->
+  <style>
+    @media (unknown-media-feature: 123px) {
+      #err-unknown .st-pass { visibility: hidden; }
+      #err-unknown .st-fail { visibility: visible; }
+    }
+    @media screen {
+      #err-recovery .st-pass { visibility: visible; }
+      #err-recovery .st-fail { visibility: hidden; }
+    }
+  </style>
+
+  <!-- Section 8b: Isolated <style> for Media Queries Level 4 range syntax -->
+  <style>
+    @media (width >= 600px) { #mq4-ge-600 { visibility: visible; } }
+    @media (width < 600px) { #mq4-lt-600 { visibility: visible; } }
+  </style>
+
+  <!-- Section 8c: Isolated <style> for MQ4/MQ5 environment & user preferences -->
+  <style>
+    @media (prefers-color-scheme: light) { #mq5-pcs-light { visibility: visible; } }
+    @media (prefers-color-scheme: dark) { #mq5-pcs-dark { visibility: visible; } }
+    @media (hover: hover) { #mq5-hover-hover { visibility: visible; } }
+    @media (hover: none) { #mq5-hover-none { visibility: visible; } }
+    @media (pointer: fine) { #mq5-pointer-fine { visibility: visible; } }
+    @media (pointer: coarse) { #mq5-pointer-coarse { visibility: visible; } }
+  </style>
+</head>
+<body>
+
+  <!-- Top Pixel Ruler (starts at x = 0) -->
+  <div class="ruler-wrap">
+    <table class="ruler-table">
+      <tr>
+        <td class="ruler-cell"><div class="ruler-label">100px</div></td>
+        <td class="ruler-cell"><div class="ruler-label">200px</div></td>
+        <td class="ruler-cell"><div class="ruler-label">300px</div></td>
+        <td class="ruler-cell"><div class="ruler-label">400px</div></td>
+        <td class="ruler-cell"><div class="ruler-label">500px</div></td>
+        <td class="ruler-cell"><div class="ruler-label">600px</div></td>
+        <td class="ruler-cell"><div class="ruler-label">700px</div></td>
+        <td class="ruler-cell"><div class="ruler-label">800px</div></td>
+        <td class="ruler-cell"><div class="ruler-label">900px</div></td>
+        <td class="ruler-cell"><div class="ruler-label">1000px</div></td>
+        <td class="ruler-cell"><div class="ruler-label">1100px</div></td>
+        <td class="ruler-cell"><div class="ruler-label">1200px</div></td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- Live Width Color Banner -->
+  <div class="width-banner">
+    <span class="wb-title">Live Viewport Width Bracket:</span>
+    <span class="wb-slot wb-lt500">&lt; 500px (Purple)</span>
+    <span class="wb-slot wb-500-799">500px - 799px (Blue)</span>
+    <span class="wb-slot wb-800-1099">800px - 1099px (Teal)</span>
+    <span class="wb-slot wb-ge1100">&gt;= 1100px (Green)</span>
+  </div>
+
+  <div class="container">
+    <h1>CSS Media Queries Visual Test Page</h1>
+    <p>Pure HTML + CSS (no JavaScript). Resize the browser window horizontally and vertically to verify dynamic breakpoints.</p>
+
+    <div class="legend">
+      <strong>Legend:</strong>
+      <span class="vis-slot" style="visibility: visible;">MATCH / VISIBLE</span>
+      slots start with <code>visibility: hidden</code> (reserving layout space) and flip to <code>visibility: visible</code> only when their media query matches.
+      &nbsp;|&nbsp;
+      <span class="st-pass">PASS</span> = expected behavior,
+      <span class="st-fail">FAIL</span> = broken/unexpected behavior.
+    </div>
+
+    <!-- Section 1: Viewport Width -->
+    <div class="section">
+      <h2>1. Viewport Width (<code>min-width</code> / <code>max-width</code> / <code>em</code>)</h2>
+
+      <h3>Mutually Exclusive Width Ranges (exactly ONE <code>MATCH</code> should be visible)</h3>
+      <div class="ladder-row">
+        <div class="ladder-cell">
+          <span class="ladder-label">(max-width: 499px)</span>
+          <span id="w-range-1" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-width: 500px) and (max-width: 799px)</span>
+          <span id="w-range-2" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-width: 800px) and (max-width: 1099px)</span>
+          <span id="w-range-3" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-width: 1100px)</span>
+          <span id="w-range-4" class="vis-slot">MATCH</span>
+        </div>
+      </div>
+
+      <h3>Cumulative <code>min-width</code> Ladder (matches all thresholds &lt;= current width)</h3>
+      <div class="ladder-row">
+        <div class="ladder-cell">
+          <span class="ladder-label">min-width: 300px</span>
+          <span id="w-min-300" class="vis-slot">VISIBLE</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">min-width: 500px</span>
+          <span id="w-min-500" class="vis-slot">VISIBLE</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">min-width: 700px</span>
+          <span id="w-min-700" class="vis-slot">VISIBLE</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">min-width: 900px</span>
+          <span id="w-min-900" class="vis-slot">VISIBLE</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">min-width: 1100px</span>
+          <span id="w-min-1100" class="vis-slot">VISIBLE</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">min-width: 1300px</span>
+          <span id="w-min-1300" class="vis-slot">VISIBLE</span>
+        </div>
+      </div>
+
+      <h3>Cumulative <code>max-width</code> Ladder (matches all thresholds &gt;= current width)</h3>
+      <div class="ladder-row">
+        <div class="ladder-cell">
+          <span class="ladder-label">max-width: 1200px</span>
+          <span id="w-max-1200" class="vis-slot">VISIBLE</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">max-width: 900px</span>
+          <span id="w-max-900" class="vis-slot">VISIBLE</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">max-width: 600px</span>
+          <span id="w-max-600" class="vis-slot">VISIBLE</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">max-width: 400px</span>
+          <span id="w-max-400" class="vis-slot">VISIBLE</span>
+        </div>
+      </div>
+
+      <h3>Relative <code>em</code> Width Units (one should match; 40em = 640px at 16px root font)</h3>
+      <div class="ladder-row">
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-width: 40em)</span>
+          <span id="w-min-40em" class="vis-slot">VISIBLE</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(max-width: 39.99em)</span>
+          <span id="w-max-39em" class="vis-slot">VISIBLE</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 2: Viewport Height -->
+    <div class="section">
+      <h2>2. Viewport Height (<code>min-height</code> / <code>max-height</code> / <code>em</code>)</h2>
+
+      <h3>Mutually Exclusive Height Ranges (exactly ONE <code>MATCH</code> should be visible)</h3>
+      <div class="ladder-row">
+        <div class="ladder-cell">
+          <span class="ladder-label">(max-height: 399px)</span>
+          <span id="h-range-1" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-height: 400px) and (max-height: 699px)</span>
+          <span id="h-range-2" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-height: 700px) and (max-height: 999px)</span>
+          <span id="h-range-3" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-height: 1000px)</span>
+          <span id="h-range-4" class="vis-slot">MATCH</span>
+        </div>
+      </div>
+
+      <h3>Cumulative <code>min-height</code> Ladder (matches all thresholds &lt;= current height)</h3>
+      <div class="ladder-row">
+        <div class="ladder-cell">
+          <span class="ladder-label">min-height: 300px</span>
+          <span id="h-min-300" class="vis-slot">VISIBLE</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">min-height: 500px</span>
+          <span id="h-min-500" class="vis-slot">VISIBLE</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">min-height: 700px</span>
+          <span id="h-min-700" class="vis-slot">VISIBLE</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">min-height: 900px</span>
+          <span id="h-min-900" class="vis-slot">VISIBLE</span>
+        </div>
+      </div>
+
+      <h3>Relative <code>em</code> Height Units (one should match; 30em = 480px at 16px root font)</h3>
+      <div class="ladder-row">
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-height: 30em)</span>
+          <span id="h-min-30em" class="vis-slot">VISIBLE</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(max-height: 29.99em)</span>
+          <span id="h-max-29em" class="vis-slot">VISIBLE</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 3: Media Types -->
+    <div class="section">
+      <h2>3. Media Types</h2>
+      <table class="grid-table">
+        <tr>
+          <th>Query</th>
+          <th>Expected on Screen</th>
+          <th>Result</th>
+        </tr>
+        <tr id="mt-all" class="expect-match">
+          <td><code>@media all</code></td>
+          <td>Should match</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+        <tr id="mt-screen" class="expect-match">
+          <td><code>@media screen</code></td>
+          <td>Should match</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+        <tr id="mt-only-screen" class="expect-match">
+          <td><code>@media only screen</code></td>
+          <td>Should match</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+        <tr id="mt-print" class="expect-nomatch">
+          <td><code>@media print</code></td>
+          <td>Should NOT match</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+        <tr id="mt-speech" class="expect-nomatch">
+          <td><code>@media speech</code></td>
+          <td>Should NOT match</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- Section 4: Logical Operators -->
+    <div class="section">
+      <h2>4. Logical Operators (<code>and</code>, <code>,</code> OR-list, <code>not</code>)</h2>
+      <table class="grid-table">
+        <tr>
+          <th>Query</th>
+          <th>Expected</th>
+          <th>Result</th>
+        </tr>
+        <tr id="op-and-true" class="expect-match">
+          <td><code>@media screen and (min-width: 1px)</code></td>
+          <td>Should match</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+        <tr id="op-and-false" class="expect-nomatch">
+          <td><code>@media screen and (max-width: 1px)</code></td>
+          <td>Should NOT match</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+        <tr id="op-or-types" class="expect-match">
+          <td><code>@media print, screen</code></td>
+          <td>Should match (OR-list)</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+        <tr id="op-or-features" class="expect-match">
+          <td><code>@media (max-width: 1px), (min-width: 1px)</code></td>
+          <td>Should match (OR-list)</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+        <tr id="op-not-print" class="expect-match">
+          <td><code>@media not print</code></td>
+          <td>Should match</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+        <tr id="op-not-screen" class="expect-nomatch">
+          <td><code>@media not screen</code></td>
+          <td>Should NOT match</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+        <tr id="op-not-all-false" class="expect-match">
+          <td><code>@media not all and (max-width: 1px)</code></td>
+          <td>Should match (negates entire query)</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+      </table>
+
+      <h3>Combined 2D Dynamic Check</h3>
+      <div class="ladder-row">
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-width: 600px) and (min-height: 400px)</span>
+          <span id="op-2d-check" class="vis-slot">MATCH</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 5: Orientation & Aspect Ratio -->
+    <div class="section">
+      <h2>5. Orientation &amp; Aspect Ratio</h2>
+      <h3>Orientation (exactly ONE should be visible; resize window wider vs taller)</h3>
+      <div class="ladder-row">
+        <div class="ladder-cell">
+          <span class="ladder-label">(orientation: landscape)</span>
+          <span id="orient-landscape" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(orientation: portrait)</span>
+          <span id="orient-portrait" class="vis-slot">MATCH</span>
+        </div>
+      </div>
+
+      <h3>Viewport Aspect Ratio</h3>
+      <div class="ladder-row">
+        <div class="ladder-cell">
+          <span class="ladder-label">(max-aspect-ratio: 1/1)</span>
+          <span id="ar-max-1-1" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-aspect-ratio: 1/1)</span>
+          <span id="ar-min-1-1" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-aspect-ratio: 4/3)</span>
+          <span id="ar-min-4-3" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-aspect-ratio: 16/9)</span>
+          <span id="ar-min-16-9" class="vis-slot">MATCH</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 6: Display & Device Features -->
+    <div class="section">
+      <h2>6. Display &amp; Device Features</h2>
+      <table class="grid-table">
+        <tr>
+          <th>Query</th>
+          <th>Expected on Color Screen</th>
+          <th>Result</th>
+        </tr>
+        <tr id="df-color" class="expect-match">
+          <td><code>@media (color)</code></td>
+          <td>Should match</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+        <tr id="df-mono" class="expect-nomatch">
+          <td><code>@media (monochrome)</code></td>
+          <td>Should NOT match</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+      </table>
+
+      <h3>Color Depth, Resolution &amp; Device Dimensions (<code>visibility: hidden</code> slots)</h3>
+      <div class="ladder-row">
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-color: 4)</span>
+          <span id="df-min-color-4" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-color: 8)</span>
+          <span id="df-min-color-8" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-resolution: 72dpi)</span>
+          <span id="df-res-72dpi" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-resolution: 96dpi)</span>
+          <span id="df-res-96dpi" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-resolution: 1dppx)</span>
+          <span id="df-res-1dppx" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-resolution: 192dpi)</span>
+          <span id="df-res-192dpi" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-device-width: 100px)</span>
+          <span id="df-dev-w-100" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(min-device-height: 100px)</span>
+          <span id="df-dev-h-100" class="vis-slot">MATCH</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 7: Visual Layout, Cascade & <style media="..."> -->
+    <div class="section">
+      <h2>7. Visual Layout, Cascade &amp; <code>&lt;style media="..."&gt;</code></h2>
+
+      <h3>Responsive Two-Column Layout (side-by-side &amp; green at &gt;= 700px; stacked &amp; amber at &lt;= 699px)</h3>
+      <div class="ladder-row">
+        <div class="ladder-cell">
+          <span class="ladder-label">Wide mode (&gt;= 700px)</span>
+          <span id="resp-wide" class="vis-slot">ACTIVE</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">Narrow mode (&lt;= 699px)</span>
+          <span id="resp-narrow" class="vis-slot">ACTIVE</span>
+        </div>
+      </div>
+      <div class="resp-wrap">
+        <div class="resp-col">
+          <strong>Column A:</strong> Side-by-side (<code>inline-block</code>) when width &gt;= 700px; stacks vertically (<code>block</code>) when width &lt;= 699px.
+        </div>
+        <div class="resp-col">
+          <strong>Column B:</strong> Shifts right next to Column A on wide viewports and drops below Column A on narrow viewports.
+        </div>
+      </div>
+
+      <h3>Cascade Order &amp; Specificity</h3>
+      <table class="grid-table">
+        <tr>
+          <th>Test</th>
+          <th>Expected</th>
+          <th>Result</th>
+        </tr>
+        <tr id="cas-override">
+          <td>Normal rule overridden by later <code>@media screen and (min-width: 1px)</code></td>
+          <td>Green PASS</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+        <tr id="cas-no-spec">
+          <td><code>@media screen and (min-width: 1px)</code> overridden by later normal rule (same selector)</td>
+          <td>Green PASS (no extra specificity)</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+      </table>
+
+      <h3><code>&lt;style media="..."&gt;</code> Attribute Tests</h3>
+      <table class="grid-table">
+        <tr>
+          <th>Tag</th>
+          <th>Expected</th>
+          <th>Result</th>
+        </tr>
+        <tr id="attr-screen" class="expect-match">
+          <td><code>&lt;style media="screen"&gt;</code></td>
+          <td>Should apply</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+        <tr id="attr-print" class="expect-nomatch">
+          <td><code>&lt;style media="print"&gt;</code></td>
+          <td>Should NOT apply</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+        <tr>
+          <td><code>&lt;style media="screen and (min-width: 600px)"&gt;</code></td>
+          <td>Visible when width &gt;= 600px</td>
+          <td><span id="attr-screen-600" class="vis-slot">MATCH (&gt;= 600px)</span></td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- Section 8: Error Recovery & Modern MQ Level 4/5 -->
+    <div class="section">
+      <h2>8. Error Recovery &amp; Modern Media Queries Level 4/5 (Isolated <code>&lt;style&gt;</code> Blocks)</h2>
+
+      <h3>Unknown Feature Error Recovery</h3>
+      <table class="grid-table">
+        <tr>
+          <th>Test</th>
+          <th>Expected</th>
+          <th>Result</th>
+        </tr>
+        <tr id="err-unknown" class="expect-nomatch">
+          <td><code>@media (unknown-media-feature: 123px)</code></td>
+          <td>Should NOT match</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+        <tr id="err-recovery" class="expect-match">
+          <td>Following <code>@media screen</code> in the same <code>&lt;style&gt;</code> block</td>
+          <td>Should still match (parser recovers)</td>
+          <td><span class="st-pass">PASS</span><span class="st-fail">FAIL</span></td>
+        </tr>
+      </table>
+
+      <h3>MQ Level 4 Range Syntax (Informational — matches if MQ4 range syntax is supported)</h3>
+      <div class="ladder-row">
+        <div class="ladder-cell">
+          <span class="ladder-label">@media (width &gt;= 600px)</span>
+          <span id="mq4-ge-600" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">@media (width &lt; 600px)</span>
+          <span id="mq4-lt-600" class="vis-slot">MATCH</span>
+        </div>
+      </div>
+
+      <h3>MQ Level 4/5 Environment &amp; User Preferences (Informational)</h3>
+      <div class="ladder-row">
+        <div class="ladder-cell">
+          <span class="ladder-label">(prefers-color-scheme: light)</span>
+          <span id="mq5-pcs-light" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(prefers-color-scheme: dark)</span>
+          <span id="mq5-pcs-dark" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(hover: hover)</span>
+          <span id="mq5-hover-hover" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(hover: none)</span>
+          <span id="mq5-hover-none" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(pointer: fine)</span>
+          <span id="mq5-pointer-fine" class="vis-slot">MATCH</span>
+        </div>
+        <div class="ladder-cell">
+          <span class="ladder-label">(pointer: coarse)</span>
+          <span id="mq5-pointer-coarse" class="vis-slot">MATCH</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

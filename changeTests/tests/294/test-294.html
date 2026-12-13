@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Test 294 - HtmlParser non-CDATA &lt;! handling</title>
+  <style>
+    body {
+      margin: 0;
+    }
+    .box {
+      width: 200px;
+      height: 100px;
+      background-color: green;
+      overflow: hidden;
+    }
+    .fail {
+      width: 200px;
+      height: 100px;
+      background-color: red;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <div id="fail1" class="fail" data-v="&lt;!"></div>
+    <div id="fail2" class="fail"></div>
+    <div id="fail3" class="fail"></div>
+    <div id="fail4" class="fail"></div>
+    <div id="fail5" class="fail"></div>
+  </div>
+
+  <!-- 1. Preserves '<' on non-CDATA '<!' inside raw text -->
+  <style>#fail1[data-v="<!"] { display: none; }</style>
+
+  <!-- 2. Preserves '<' in '<!--' CDO wrapper inside <style> -->
+  <style><!--
+  #fail2 { display: none; }
+  --></style>
+
+  <!-- 3. '<!' immediately before </style> must not swallow </style> -->
+  <style>/*<!</style>
+  <style>#fail3 { display: none; }</style>
+
+  <!-- 4. Partial '[CDATA[' prefix immediately before </style> must not swallow </style> -->
+  <style>/*<![CD</style>
+  <style>#fail4 { display: none; }</style>
+
+  <!-- 5. '<!' immediately before </textarea> must not swallow </textarea> and subsequent <style> -->
+  <textarea style="display: none"><!</textarea>
+  <style>#fail5 { display: none; }</style>
+  <textarea style="display: none"></textarea>
+</body>
+</html>

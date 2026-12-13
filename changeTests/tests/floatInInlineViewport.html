@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Regression Test: Pending Float in Inline Root Viewport</title>
+  <style>
+    html, body {
+      display: inline;
+    }
+    .float-box {
+      float: left;
+      width: 100px;
+      height: 60px;
+      margin: 4px 8px 4px 0;
+      background-color: #4CAF50;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  Prefix text before float
+  <div class="float-box">Float Box</div>
+  <span>
+    This trailing inline text must be long enough to wrap onto a second line even on wide
+    viewports such as 900px, forcing addWordToLine to trigger OverflowException, addLine,
+    lineDone, and placeFloat inside the root HTMLDocumentImpl RBlockViewport where
+    modelNode is HTMLDocumentImpl rather than HTMLElementImpl. Adding a few extra words
+    ensures reliable line wrapping across different default font metrics and screen widths.
+  </span>
+</body>
+</html>

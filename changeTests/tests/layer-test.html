@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Cascade Layers (@layer) Test Page</title>
+  <style>
+    /* 1. Explicit Tailwind-style layer ordering (earlier = lower normal priority) */
+    @layer theme, base, components, utilities;
+
+    /* Put utilities FIRST in source order to prove @layer statement order wins over source order and specificity */
+    @layer utilities {
+      .text-green {
+        color: #15803d;
+        background-color: #dcfce7;
+      }
+      .p-6 {
+        padding: 24px;
+      }
+      .imp-later {
+        color: #1d4ed8 !important;
+        background-color: #dbeafe !important;
+      }
+      .inline-target {
+        color: #b91c1c;
+      }
+
+      /* 7a. Responsive @media inside @layer utilities */
+      @media (min-width: 600px) {
+        .wide-teal {
+          color: #0f766e;
+          background-color: #ccfbf1;
+        }
+      }
+    }
+
+    @layer components {
+      #card-section .card.text-green {
+        color: #1d4ed8;
+        background-color: #dbeafe;
+        padding: 12px;
+      }
+      .box {
+        border: 2px solid #cbd5e1;
+        margin-bottom: 12px;
+        font-family: sans-serif;
+      }
+    }
+
+    @layer base {
+      #card-section div.card {
+        color: #b91c1c;
+        background-color: #fee2e2;
+        padding: 4px;
+      }
+      .imp-earlier {
+        color: #15803d !important;
+        background-color: #dcfce7 !important;
+      }
+    }
+
+    /* 2. Unlayered author styles beat all layered normal rules regardless of specificity */
+    .unlayered-win {
+      color: #7e22ce;
+      background-color: #f3e8ff;
+    }
+
+    /* 3. Unlayered !important loses to layered !important */
+    #important-box {
+      color: #b91c1c !important;
+      background-color: #fee2e2 !important;
+    }
+
+    /* 5. Nested sublayers vs parent layer */
+    @layer framework {
+      #sublayer-parent-wins {
+        color: #15803d;
+        background-color: #dcfce7;
+      }
+      @layer sub {
+        #sublayer-parent-wins {
+          color: #b91c1c;
+          background-color: #fee2e2;
+        }
+        #sublayer-imp-wins {
+          color: #15803d !important;
+          background-color: #dcfce7 !important;
+        }
+      }
+      #sublayer-imp-wins {
+        color: #b91c1c !important;
+        background-color: #fee2e2 !important;
+      }
+    }
+
+    /* Dot notation appends to existing framework.sub */
+    @layer framework.sub {
+      #sublayer-dot {
+        color: #0369a1;
+        background-color: #e0f2fe;
+      }
+    }
+
+    /* 6. Anonymous layers ordered by declaration position */
+    @layer {
+      #anon-box.anon-second {
+        color: #b91c1c;
+        background-color: #fee2e2;
+      }
+    }
+    @layer {
+      .anon-second {
+        color: #15803d;
+        background-color: #dcfce7;
+      }
+    }
+
+    /* 7b. @layer inside @media */
+    @media screen {
+      @layer utilities {
+        .media-layer-orange {
+          color: #c2410c;
+          background-color: #ffedd5;
+        }
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Cascade Layers (<code>@layer</code>) Visual Test</h1>
+
+  <div id="card-section">
+    <div id="tailwind-box" class="box card text-green p-6">
+      <strong>1. Tailwind Layer Ordering:</strong>
+      <code>.text-green.p-6</code> in <code>@layer utilities</code> (written first, low specificity)
+      beats <code>#card-section .card.text-green</code> in <code>components</code> and
+      <code>#card-section div.card</code> in <code>base</code>.
+      <br>Expected: <strong>Green text on light green background, 24px padding</strong>.
+    </div>
+  </div>
+
+  <div id="unlayered-box" class="box text-green unlayered-win p-6">
+    <strong>2. Unlayered vs Layered (Normal):</strong>
+    Unlayered <code>.unlayered-win</code> beats layered <code>@layer utilities</code>.
+    <br>Expected: <strong>Purple text on light purple background</strong>.
+  </div>
+
+  <div id="important-box" class="box p-6 imp-earlier imp-later">
+    <strong>3. <code>!important</code> Reversal:</strong>
+    Earlier layer <code>@layer base</code> (<code>.imp-earlier !important</code>) beats
+    later layer <code>@layer utilities</code> (<code>.imp-later !important</code>) and
+    unlayered <code>#important-box !important</code>.
+    <br>Expected: <strong>Green text on light green background</strong>.
+  </div>
+
+  <div id="inline-box" class="box p-6 inline-target" style="color: #0f172a; background-color: #e2e8f0;">
+    <strong>4a. Inline Style (Normal):</strong>
+    <code>style="..."</code> beats all layered and unlayered author styles.
+    <br>Expected: <strong>Dark slate text on light gray background</strong>.
+  </div>
+
+  <div id="inline-imp-box" class="box p-6 imp-earlier" style="color: #854d0e !important; background-color: #fef9c3 !important;">
+    <strong>4b. Inline Style (<code>!important</code>):</strong>
+    <code>style="... !important"</code> beats <code>@layer base !important</code>.
+    <br>Expected: <strong>Dark amber text on light yellow background</strong>.
+  </div>
+
+  <div id="sublayer-parent-wins" class="box p-6">
+    <strong>5a. Sublayer vs Parent (Normal):</strong>
+    Direct rule in <code>@layer framework</code> beats <code>@layer framework.sub</code>.
+    <br>Expected: <strong>Green text on light green background</strong>.
+  </div>
+
+  <div id="sublayer-imp-wins" class="box p-6">
+    <strong>5b. Sublayer vs Parent (<code>!important</code>):</strong>
+    <code>!important</code> in <code>@layer framework.sub</code> beats <code>!important</code> in parent <code>@layer framework</code>.
+    <br>Expected: <strong>Green text on light green background</strong>.
+  </div>
+
+  <div id="sublayer-dot" class="box p-6">
+    <strong>5c. Dot Notation Sublayer:</strong>
+    <code>@layer framework.sub</code> applies rules.
+    <br>Expected: <strong>Sky blue text on light blue background</strong>.
+  </div>
+
+  <div id="anon-box" class="box p-6 anon-second">
+    <strong>6. Anonymous Layers:</strong>
+    Second anonymous <code>@layer</code> overrides first even with lower specificity.
+    <br>Expected: <strong>Green text on light green background</strong>.
+  </div>
+
+  <div id="media-inside-layer" class="box p-6 wide-teal">
+    <strong>7a. <code>@media</code> inside <code>@layer</code>:</strong>
+    Applies when viewport width &ge; 600px.
+    <br>Expected (&ge; 600px): <strong>Teal text on light teal background</strong>.
+  </div>
+
+  <div id="layer-inside-media" class="box p-6 media-layer-orange">
+    <strong>7b. <code>@layer</code> inside <code>@media screen</code>:</strong>
+    Expected on screen: <strong>Orange text on light orange background</strong>.
+  </div>
+</body>
+</html>
