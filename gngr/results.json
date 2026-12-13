@@ -3874,19 +3874,19 @@
         "id": "padding-top-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "padding-shorthand-004.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "padding-shorthand-003.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "padding-shorthand-002.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "padding-shorthand-001.xht"
       },
       {
@@ -7070,19 +7070,19 @@
         "id": "margin-top-004.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-shorthand-004.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-shorthand-003.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-shorthand-002.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-shorthand-001.xht"
       },
       {
@@ -17126,7 +17126,7 @@
         "id": "c536-bgpos-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "c536-bgpos-000.xht"
       },
       {
@@ -23466,7 +23466,7 @@
         "id": "background-position-002.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "background-position-001.xht"
       },
       {
