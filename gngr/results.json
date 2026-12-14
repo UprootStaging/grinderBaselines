@@ -126,7 +126,7 @@
         "id": "width-applies-to-016.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "width-applies-to-015.xht"
       },
       {
@@ -470,7 +470,7 @@
         "id": "white-space-processing-056.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-processing-055.xht"
       },
       {
@@ -486,11 +486,11 @@
         "id": "white-space-processing-052.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-processing-051.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-processing-050.xht"
       },
       {
@@ -522,7 +522,7 @@
         "id": "white-space-processing-042.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-processing-041.xht"
       },
       {
@@ -530,39 +530,39 @@
         "id": "white-space-processing-040.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-processing-039.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-processing-038.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-processing-037.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-processing-036.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-processing-035.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-processing-034.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-processing-033.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-processing-032.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-processing-031.xht"
       },
       {
@@ -598,19 +598,19 @@
         "id": "white-space-processing-023.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-processing-022.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-processing-021.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-processing-020.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-processing-019.xht"
       },
       {
@@ -634,7 +634,7 @@
         "id": "white-space-processing-012.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-processing-011.xht"
       },
       {
@@ -662,7 +662,7 @@
         "id": "white-space-processing-002.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-processing-001.xht"
       },
       {
@@ -758,7 +758,7 @@
         "id": "white-space-generated-content-before-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-collapsing-breaks-001.xht"
       },
       {
@@ -798,35 +798,35 @@
         "id": "white-space-bidirectionality-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-applies-to-015.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-applies-to-014.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-applies-to-013.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-applies-to-012.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-applies-to-011.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-applies-to-010.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-applies-to-009.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-applies-to-008.xht"
       },
       {
@@ -834,11 +834,11 @@
         "id": "white-space-applies-to-007.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-applies-to-006.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-applies-to-005.xht"
       },
       {
@@ -846,11 +846,11 @@
         "id": "white-space-applies-to-003.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-applies-to-002.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-applies-to-001.xht"
       },
       {
@@ -862,11 +862,11 @@
         "id": "white-space-007.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-006.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-005.xht"
       },
       {
@@ -878,11 +878,11 @@
         "id": "white-space-003.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-002.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-001.xht"
       },
       {
@@ -934,7 +934,7 @@
         "id": "vertical-align-sub-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "vertical-align-nested-top-001.xht"
       },
       {
@@ -970,7 +970,7 @@
         "id": "vertical-align-baseline-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "vertical-align-applies-to-015.xht"
       },
       {
@@ -990,7 +990,7 @@
         "id": "vertical-align-applies-to-009.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "vertical-align-applies-to-008.xht"
       },
       {
@@ -3354,7 +3354,7 @@
         "id": "positioning-float-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "position-static-001.xht"
       },
       {
@@ -3370,7 +3370,7 @@
         "id": "position-relative-037.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "position-relative-035.xht"
       },
       {
@@ -3518,7 +3518,7 @@
         "id": "position-applies-to-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "position-absolute-percentage-inherit-001.xht"
       },
       {
@@ -3566,7 +3566,7 @@
         "id": "painting-order-underline-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "padding-top-applies-to-015.xht"
       },
       {
@@ -3890,7 +3890,7 @@
         "id": "padding-shorthand-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "padding-right-applies-to-015.xht"
       },
       {
@@ -4202,11 +4202,11 @@
         "id": "padding-right-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "padding-percentage-inherit-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "padding-left-applies-to-015.xht"
       },
       {
@@ -4530,7 +4530,7 @@
         "id": "padding-em-inherit-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "padding-bottom-applies-to-015.xht"
       },
       {
@@ -4842,7 +4842,7 @@
         "id": "padding-background-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "padding-applies-to-015.xht"
       },
       {
@@ -4942,7 +4942,7 @@
         "id": "overflow-propagation-001a.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "overflow-applies-to-015.xht"
       },
       {
@@ -5418,7 +5418,7 @@
         "id": "numbers-units-013.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "numbers-units-012.xht"
       },
       {
@@ -5482,7 +5482,7 @@
         "id": "min-width-applies-to-016.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "min-width-applies-to-015.xht"
       },
       {
@@ -5814,7 +5814,7 @@
         "id": "min-height-percentage-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "min-height-applies-to-015.xht"
       },
       {
@@ -6138,7 +6138,7 @@
         "id": "max-width-applies-to-016.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "max-width-applies-to-015.xht"
       },
       {
@@ -6494,7 +6494,7 @@
         "id": "max-height-applies-to-016.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "max-height-applies-to-015.xht"
       },
       {
@@ -6818,7 +6818,7 @@
         "id": "matching-brackets-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-top-applies-to-015.xht"
       },
       {
@@ -7086,7 +7086,7 @@
         "id": "margin-shorthand-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-right-applies-to-015.xht"
       },
       {
@@ -7338,7 +7338,7 @@
         "id": "margin-percentage-inherit-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-left-applies-to-015.xht"
       },
       {
@@ -8158,11 +8158,11 @@
         "id": "margin-border-padding-003.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-border-padding-002.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-border-padding-001.xht"
       },
       {
@@ -8446,11 +8446,11 @@
         "id": "line-height-oof-descendants-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-bleed-002.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-bleed-001.xht"
       },
       {
@@ -8458,31 +8458,31 @@
         "id": "line-height-applies-to-016.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-applies-to-015.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-applies-to-014.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-applies-to-013.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-applies-to-012.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-applies-to-009.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-applies-to-008.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-applies-to-007.xht"
       },
       {
@@ -8494,19 +8494,19 @@
         "id": "line-height-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-applies-to-004.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-applies-to-003.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-applies-to-002.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-applies-to-001.xht"
       },
       {
@@ -8530,7 +8530,7 @@
         "id": "line-height-202.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-201.xht"
       },
       {
@@ -8542,7 +8542,7 @@
         "id": "line-height-128.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-127.xht"
       },
       {
@@ -8550,7 +8550,7 @@
         "id": "line-height-126.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-125.xht"
       },
       {
@@ -8558,15 +8558,15 @@
         "id": "line-height-121.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-112.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-106.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-105.xht"
       },
       {
@@ -8606,11 +8606,11 @@
         "id": "line-height-090.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-084.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-083.xht"
       },
       {
@@ -8630,11 +8630,11 @@
         "id": "line-height-079.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-073.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-072.xht"
       },
       {
@@ -8654,11 +8654,11 @@
         "id": "line-height-068.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-062.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-061.xht"
       },
       {
@@ -8670,7 +8670,7 @@
         "id": "line-height-059.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-058.xht"
       },
       {
@@ -8678,11 +8678,11 @@
         "id": "line-height-057.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-051.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-050.xht"
       },
       {
@@ -8698,11 +8698,11 @@
         "id": "line-height-046.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-040.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-039.xht"
       },
       {
@@ -8718,11 +8718,11 @@
         "id": "line-height-035.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-029.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-028.xht"
       },
       {
@@ -8742,11 +8742,11 @@
         "id": "line-height-024.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-018.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-017.xht"
       },
       {
@@ -8762,11 +8762,11 @@
         "id": "line-height-013.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-007.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "line-height-006.xht"
       },
       {
@@ -9278,7 +9278,7 @@
         "id": "left-004.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "leading-001.xht"
       },
       {
@@ -9338,7 +9338,7 @@
         "id": "inlines-016.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "inlines-013.xht"
       },
       {
@@ -9566,7 +9566,7 @@
         "id": "inline-formatting-context-012.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "inline-formatting-context-011.xht"
       },
       {
@@ -9650,7 +9650,7 @@
         "id": "inline-block-width-001a.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "inline-block-valign-002.xht"
       },
       {
@@ -9714,11 +9714,11 @@
         "id": "inline-block-replaced-height-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "inline-block-non-replaced-width-004.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "inline-block-non-replaced-width-003.xht"
       },
       {
@@ -9778,7 +9778,7 @@
         "id": "inline-block-alignment-002.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "inline-block-000.xht"
       },
       {
@@ -10022,7 +10022,7 @@
         "id": "height-applies-to-016.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "height-applies-to-015.xht"
       },
       {
@@ -10042,7 +10042,7 @@
         "id": "height-applies-to-011.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "height-applies-to-010a.xht"
       },
       {
@@ -10386,7 +10386,7 @@
         "id": "fonts-013.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "fonts-012.xht"
       },
       {
@@ -10606,7 +10606,7 @@
         "id": "font-style-applies-to-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "font-size-zero-2.xht"
       },
       {
@@ -10626,7 +10626,7 @@
         "id": "font-size-adjust-zero-1.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "font-size-124.xht"
       },
       {
@@ -11342,7 +11342,7 @@
         "id": "floats-146.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-145.xht"
       },
       {
@@ -11670,27 +11670,27 @@
         "id": "float-nowrap-1.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "float-non-replaced-width-012.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "float-non-replaced-width-011.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "float-non-replaced-width-010.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "float-non-replaced-width-009.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "float-non-replaced-width-008.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "float-non-replaced-width-007.xht"
       },
       {
@@ -11722,7 +11722,7 @@
         "id": "float-inside-inline-between-blocks-1.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "float-applies-to-015.xht"
       },
       {
@@ -12094,11 +12094,11 @@
         "id": "first-line-pseudo-016.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "first-line-pseudo-015.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "first-line-pseudo-014.xht"
       },
       {
@@ -14150,7 +14150,7 @@
         "id": "display-006.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "display-005.xht"
       },
       {
@@ -14970,7 +14970,7 @@
         "id": "content-138.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "content-136.xht"
       },
       {
@@ -16694,7 +16694,7 @@
         "id": "c64-uri-000.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "c63-color-000.xht"
       },
       {
@@ -16742,7 +16742,7 @@
         "id": "c5525-fltmrgn-000.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "c5525-fltinln-000.xht"
       },
       {
@@ -16770,7 +16770,7 @@
         "id": "c5515-brdr-w-002.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "c5515-brdr-w-001.xht"
       },
       {
@@ -16834,7 +16834,7 @@
         "id": "c5511-brdr-tw-002.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "c5511-brdr-tw-001.xht"
       },
       {
@@ -17070,11 +17070,11 @@
         "id": "c5501-imrgn-t-000.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "c548-ln-ht-004.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "c548-ln-ht-003.xht"
       },
       {
@@ -17094,7 +17094,7 @@
         "id": "c548-leadin-000.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "c547-indent-001.xht"
       },
       {
@@ -17214,7 +17214,7 @@
         "id": "c44-ln-box-000.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "c43-rpl-ibx-000.xht"
       },
       {
@@ -17706,7 +17706,7 @@
         "id": "border-width-shorthand-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-width-applies-to-015.xht"
       },
       {
@@ -17778,7 +17778,7 @@
         "id": "border-width-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-top-width-applies-to-015.xht"
       },
       {
@@ -18066,7 +18066,7 @@
         "id": "border-top-style-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-top-color-applies-to-015.xht"
       },
       {
@@ -18702,7 +18702,7 @@
         "id": "border-top-color-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-top-applies-to-015.xht"
       },
       {
@@ -18846,7 +18846,7 @@
         "id": "border-seams-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-right-width-applies-to-015.xht"
       },
       {
@@ -19134,7 +19134,7 @@
         "id": "border-right-style-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-right-color-applies-to-015.xht"
       },
       {
@@ -19770,7 +19770,7 @@
         "id": "border-right-color-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-right-applies-to-015.xht"
       },
       {
@@ -19854,7 +19854,7 @@
         "id": "border-padding-bleed-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-left-width-applies-to-015.xht"
       },
       {
@@ -20138,7 +20138,7 @@
         "id": "border-left-style-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-left-color-applies-to-015.xht"
       },
       {
@@ -20774,7 +20774,7 @@
         "id": "border-left-color-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-left-applies-to-015.xht"
       },
       {
@@ -20946,7 +20946,7 @@
         "id": "border-color-shorthand-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-color-applies-to-015.xht"
       },
       {
@@ -21038,7 +21038,7 @@
         "id": "border-collapse-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-bottom-width-applies-to-015.xht"
       },
       {
@@ -21326,7 +21326,7 @@
         "id": "border-bottom-style-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-bottom-color-applies-to-015.xht"
       },
       {
@@ -21962,7 +21962,7 @@
         "id": "border-bottom-color-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-bottom-applies-to-015.xht"
       },
       {
@@ -22034,7 +22034,7 @@
         "id": "border-bottom-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-applies-to-015.xht"
       },
       {
@@ -22346,7 +22346,7 @@
         "id": "block-formatting-contexts-015.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "block-formatting-contexts-012.xht"
       },
       {
@@ -22738,7 +22738,7 @@
         "id": "before-content-display-016.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "before-content-display-015.xht"
       },
       {
@@ -22778,7 +22778,7 @@
         "id": "before-content-display-006.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "before-content-display-005.xht"
       },
       {
@@ -22950,7 +22950,7 @@
         "id": "background-repeat-no-repeat.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "background-repeat-applies-to-015.xht"
       },
       {
@@ -23018,7 +23018,7 @@
         "id": "background-repeat-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "background-position-applies-to-015.xht"
       },
       {
@@ -23038,11 +23038,11 @@
         "id": "background-position-applies-to-013.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "background-position-applies-to-012.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "background-position-applies-to-009.xht"
       },
       {
@@ -23534,7 +23534,7 @@
         "id": "background-image-cover-002.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "background-image-applies-to-015.xht"
       },
       {
@@ -23598,7 +23598,7 @@
         "id": "background-image-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "background-color-applies-to-015.xht"
       },
       {
@@ -24302,7 +24302,7 @@
         "id": "background-attachment-009.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "background-applies-to-015.xht"
       },
       {
@@ -25234,7 +25234,7 @@
         "id": "anonymous-boxes-inheritance-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "anonymous-boxes-001b.xht"
       },
       {
@@ -25274,7 +25274,7 @@
         "id": "after-content-display-016.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "after-content-display-015.xht"
       },
       {
@@ -25314,7 +25314,7 @@
         "id": "after-content-display-006.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "after-content-display-005.xht"
       },
       {
@@ -25534,11 +25534,11 @@
         "id": "abspos-027.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "abspos-026.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "abspos-025.xht"
       },
       {
@@ -25582,11 +25582,11 @@
         "id": "abspos-013.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "abspos-012.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "abspos-011.xht"
       },
       {
@@ -25962,19 +25962,19 @@
         "id": "absolute-non-replaced-width-021.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "absolute-non-replaced-width-020.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "absolute-non-replaced-width-019.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "absolute-non-replaced-width-018.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "absolute-non-replaced-width-017.xht"
       },
       {
