@@ -1,3 +1,5 @@
 /nightly-unstable/html4
 /nightly-unstable/xhtml1print
 /nightly-unstable/other
+
+__pycache__
