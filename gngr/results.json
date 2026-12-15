@@ -3558,7 +3558,7 @@
         "id": "position-006.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "percent-height-1.xht"
       },
       {
@@ -9554,7 +9554,7 @@
         "id": "inline-formatting-context-022.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "inline-formatting-context-015.xht"
       },
       {
@@ -10002,7 +10002,7 @@
         "id": "height-percentage-003a.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "height-percentage-003.xht"
       },
       {
@@ -22270,7 +22270,7 @@
         "id": "block-in-inline-relpos-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "block-in-inline-percents-001.xht"
       },
       {
@@ -25438,7 +25438,7 @@
         "id": "abspos-containing-block-initial-009b.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "abspos-containing-block-initial-009a.xht"
       },
       {
