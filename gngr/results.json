@@ -17266,7 +17266,7 @@
         "id": "c412-hz-box-000.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "c412-blockw-000.xht"
       },
       {
@@ -17410,7 +17410,7 @@
         "id": "box-sizing-003.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "box-sizing-001.xht"
       },
       {
@@ -25386,7 +25386,7 @@
         "id": "abspos-overflow-009.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "abspos-overflow-008.xht"
       },
       {
@@ -25398,7 +25398,7 @@
         "id": "abspos-overflow-006.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "abspos-overflow-005.xht"
       },
       {
@@ -25938,7 +25938,7 @@
         "id": "absolute-non-replaced-width-027.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "absolute-non-replaced-width-026.xht"
       },
       {
