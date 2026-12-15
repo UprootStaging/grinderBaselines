@@ -22,7 +22,7 @@
         "id": "z-index-abspos-002.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "z-index-abspos-001.xht"
       },
       {
@@ -15378,15 +15378,15 @@
         "id": "containing-block-001.xht"
       },
       {
-        "pass": true,
+        "pass": false,
         "id": "contain-paint-stacking-context-001b.xht"
       },
       {
-        "pass": true,
+        "pass": false,
         "id": "contain-paint-stacking-context-001a.xht"
       },
       {
-        "pass": true,
+        "pass": false,
         "id": "contain-layout-stacking-context-001.xht"
       },
       {
@@ -23462,7 +23462,7 @@
         "id": "background-position-004.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "background-position-002.xht"
       },
       {
@@ -24242,7 +24242,7 @@
         "id": "background-bg-pos-208.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "background-bg-pos-206.xht"
       },
       {
