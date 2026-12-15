@@ -8178,11 +8178,11 @@
         "id": "margin-applies-to-015.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-applies-to-014.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-applies-to-013.xht"
       },
       {
@@ -25206,7 +25206,7 @@
         "id": "at-charset-004.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "at-charset-003.xht"
       },
       {
