@@ -11158,19 +11158,19 @@
         "id": "floats-wrap-top-below-inline-001l.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-wrap-top-below-bfc-003r.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-wrap-top-below-bfc-003l.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-wrap-top-below-bfc-002r.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-wrap-top-below-bfc-002l.xht"
       },
       {
@@ -11202,7 +11202,7 @@
         "id": "floats-wrap-bfc-006.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-wrap-bfc-005.xht"
       },
       {
@@ -11214,11 +11214,11 @@
         "id": "floats-wrap-bfc-003-right-table.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-wrap-bfc-003-right-overflow.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-wrap-bfc-003-left-table.xht"
       },
       {
@@ -11226,11 +11226,11 @@
         "id": "floats-wrap-bfc-003-left-overflow.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-wrap-bfc-002-right-table.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-wrap-bfc-002-right-overflow.xht"
       },
       {
@@ -11242,11 +11242,11 @@
         "id": "floats-wrap-bfc-002-left-overflow.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-wrap-bfc-001-right-table.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-wrap-bfc-001-right-overflow.xht"
       },
       {
@@ -11306,11 +11306,11 @@
         "id": "floats-line-wrap-shifted-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-bfc-002.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-bfc-001.xht"
       },
       {
@@ -11546,7 +11546,7 @@
         "id": "floats-006.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-005.xht"
       },
       {
@@ -16418,7 +16418,7 @@
         "id": "clear-applies-to-014.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "clear-applies-to-013.xht"
       },
       {
@@ -22342,7 +22342,7 @@
         "id": "block-formatting-contexts-016.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "block-formatting-contexts-015.xht"
       },
       {
