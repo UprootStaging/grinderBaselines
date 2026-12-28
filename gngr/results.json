@@ -9990,7 +9990,7 @@
         "id": "height-table-cell-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "height-percentage-005.xht"
       },
       {
@@ -10006,7 +10006,7 @@
         "id": "height-percentage-003.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "height-percentage-002.xht"
       },
       {
@@ -22930,7 +22930,7 @@
         "id": "background-root-002.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "background-root-001.xht"
       },
       {
