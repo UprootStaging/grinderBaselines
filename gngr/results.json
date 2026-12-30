@@ -746,7 +746,7 @@
         "id": "white-space-mixed-003.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "white-space-mixed-002.xht"
       },
       {
@@ -2834,7 +2834,7 @@
         "id": "root-box-002.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "root-box-001.xht"
       },
       {
@@ -7598,27 +7598,27 @@
         "id": "margin-em-inherit-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-clear-017.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-clear-016.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-clear-015.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-clear-014.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-clear-013.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-clear-012.xht"
       },
       {
@@ -7642,7 +7642,7 @@
         "id": "margin-collapse-166.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-165.xht"
       },
       {
@@ -7654,7 +7654,7 @@
         "id": "margin-collapse-158.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-157.xht"
       },
       {
@@ -7670,15 +7670,15 @@
         "id": "margin-collapse-142.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-138.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-137.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-135.xht"
       },
       {
@@ -7742,7 +7742,7 @@
         "id": "margin-collapse-106.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-105.xht"
       },
       {
@@ -7758,19 +7758,19 @@
         "id": "margin-collapse-102.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-101.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-041.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-040.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-039.xht"
       },
       {
@@ -7782,15 +7782,15 @@
         "id": "margin-collapse-037.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-035.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-034.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-033.xht"
       },
       {
@@ -7802,7 +7802,7 @@
         "id": "margin-collapse-028.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-027.xht"
       },
       {
@@ -7818,7 +7818,7 @@
         "id": "margin-collapse-024.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-023.xht"
       },
       {
@@ -7834,11 +7834,11 @@
         "id": "margin-collapse-020.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-019.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-018.xht"
       },
       {
@@ -7846,7 +7846,7 @@
         "id": "margin-collapse-017.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-collapse-016.xht"
       },
       {
@@ -7974,11 +7974,11 @@
         "id": "margin-bottom-109.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-bottom-104.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "margin-bottom-103.xht"
       },
       {
@@ -11174,11 +11174,11 @@
         "id": "floats-wrap-top-below-bfc-002l.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-wrap-top-below-bfc-001r.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-wrap-top-below-bfc-001l.xht"
       },
       {
@@ -11186,7 +11186,7 @@
         "id": "floats-wrap-bfc-outside-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-wrap-bfc-007.xht"
       },
       {
@@ -11346,7 +11346,7 @@
         "id": "floats-145.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-144.xht"
       },
       {
@@ -11438,15 +11438,15 @@
         "id": "floats-114.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-113.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-112.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "floats-111.xht"
       },
       {
@@ -16330,7 +16330,7 @@
         "id": "clip-004.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "clearance-006.xht"
       },
       {
@@ -16342,15 +16342,15 @@
         "id": "clear-initial-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "clear-float-009.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "clear-float-008.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "clear-float-007.xht"
       },
       {
@@ -16374,11 +16374,11 @@
         "id": "clear-float-002.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "clear-float-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "clear-default-inheritance-001.xht"
       },
       {
@@ -16386,19 +16386,19 @@
         "id": "clear-clearance-calculation-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "clear-clearance-calculation-004.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "clear-clearance-calculation-003.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "clear-clearance-calculation-002.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "clear-clearance-calculation-001.xht"
       },
       {
@@ -16414,7 +16414,7 @@
         "id": "clear-applies-to-015.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "clear-applies-to-014.xht"
       },
       {
@@ -16422,7 +16422,7 @@
         "id": "clear-applies-to-013.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "clear-applies-to-012.xht"
       },
       {
@@ -16466,7 +16466,7 @@
         "id": "clear-applies-to-000.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "clear-005.xht"
       },
       {
@@ -22854,7 +22854,7 @@
         "id": "background-root-024.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "background-root-023.xht"
       },
       {
@@ -25546,7 +25546,7 @@
         "id": "abspos-024.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "abspos-022.xht"
       },
       {
