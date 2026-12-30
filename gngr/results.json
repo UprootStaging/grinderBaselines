@@ -166,7 +166,7 @@
         "id": "width-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "width-applies-to-004.xht"
       },
       {
@@ -1022,7 +1022,7 @@
         "id": "vertical-align-applies-to-001.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "vertical-align-121.xht"
       },
       {
@@ -2002,7 +2002,7 @@
         "id": "table-visual-layout-018.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "table-visual-layout-017.xht"
       },
       {
@@ -6178,7 +6178,7 @@
         "id": "max-width-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "max-width-applies-to-004.xht"
       },
       {
@@ -10066,7 +10066,7 @@
         "id": "height-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "height-applies-to-004.xht"
       },
       {
@@ -14198,7 +14198,7 @@
         "id": "direction-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "direction-applies-to-004.xht"
       },
       {
@@ -17810,7 +17810,7 @@
         "id": "border-top-width-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-top-width-applies-to-004.xht"
       },
       {
@@ -18098,7 +18098,7 @@
         "id": "border-top-color-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-top-color-applies-to-004.xht"
       },
       {
@@ -18734,7 +18734,7 @@
         "id": "border-top-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-top-applies-to-004.xht"
       },
       {
@@ -18878,7 +18878,7 @@
         "id": "border-right-width-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-right-width-applies-to-004.xht"
       },
       {
@@ -19166,7 +19166,7 @@
         "id": "border-right-color-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-right-color-applies-to-004.xht"
       },
       {
@@ -19802,7 +19802,7 @@
         "id": "border-right-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-right-applies-to-004.xht"
       },
       {
@@ -19886,7 +19886,7 @@
         "id": "border-left-width-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-left-width-applies-to-004.xht"
       },
       {
@@ -20170,7 +20170,7 @@
         "id": "border-left-color-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-left-color-applies-to-004.xht"
       },
       {
@@ -20806,7 +20806,7 @@
         "id": "border-left-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-left-applies-to-004.xht"
       },
       {
@@ -21070,7 +21070,7 @@
         "id": "border-bottom-width-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-bottom-width-applies-to-004.xht"
       },
       {
@@ -21358,7 +21358,7 @@
         "id": "border-bottom-color-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-bottom-color-applies-to-004.xht"
       },
       {
@@ -21994,7 +21994,7 @@
         "id": "border-bottom-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "border-bottom-applies-to-004.xht"
       },
       {
@@ -22982,7 +22982,7 @@
         "id": "background-repeat-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "background-repeat-applies-to-004.xht"
       },
       {
@@ -23566,7 +23566,7 @@
         "id": "background-image-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "background-image-applies-to-004.xht"
       },
       {
@@ -23630,7 +23630,7 @@
         "id": "background-color-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "background-color-applies-to-004.xht"
       },
       {
@@ -24334,7 +24334,7 @@
         "id": "background-applies-to-005.xht"
       },
       {
-        "pass": false,
+        "pass": true,
         "id": "background-applies-to-004.xht"
       },
       {
